@@ -6,6 +6,9 @@
         <permission name="android.permission.BLUETOOTH_PRIVILEGED" />
         <permission name="android.permission.OVERRIDE_SYSTEM_KEY_BEHAVIOR_IN_FOCUSED_WINDOW" />
         <permission name="android.permission.PACKAGE_USAGE_STATS" />
+        <!-- "Stay unlocked on wrist": the launcher's OnWristTrustAgent. config_defaultTrustAgent stays
+             empty, so TrustManagerService enables this new system agent by itself. -->
+        <permission name="android.permission.PROVIDE_TRUST_AGENT" />
         <permission name="android.permission.REBOOT" />
         <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" />
         <permission name="android.permission.SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE" />
